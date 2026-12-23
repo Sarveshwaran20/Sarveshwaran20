@@ -9,7 +9,7 @@ I’m a developer with a strong focus on creating interactive and user-friendly 
 * 🌍  I'm based out of India
 * ✉️  You can contact me at [sarveshwaran.k2008@gmail.com](mailto:sarveshwaran.k2008@gmail.com)
 * 🚀  I'm currently working on [Orbit Matrix MVP](http://sarveshwaran20.github.io/Orbit-Matrix/)
-* 🧠  I'm currently learning C# and Unity
+* 🧠  I'm currently learning To survive in this world
 * 💬  Nothing interesting about me
 
 # 💻 Tech Stack:
